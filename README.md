@@ -28,10 +28,10 @@ Open to **Data Engineer**, **Python Developer** and **Backend Engineer** roles.
 </picture>
 
 <p>
-<a href="https://github.com/tadoumant/elections-dashboard"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-elections-dark.svg"><img alt="02 · Morocco 2021 Communal Elections Dashboard — cascading region, province and commune filters with Chart.js visualisations" src="./assets/project-elections-light.svg" width="49%"></picture></a>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-platform-dark.svg"><img alt="03 · Roadside-assistance platform — React, Flask REST API with JWT, PostgreSQL, Telegram alerts, deployed on Fly.io (private client work)" src="./assets/project-platform-light.svg" width="49%"></picture>
+<a href="https://tadoumant.github.io/elections-dashboard/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-elections-dark.svg"><img alt="02 · Morocco 2021 Communal Elections Dashboard — cascading region, province and commune filters with Chart.js visualisations" src="./assets/project-elections-light.svg" width="49%"></picture></a>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-platform-dark.svg"><img alt="03 · Roadside-assistance platform — React, Flask REST API with JWT, PostgreSQL, Telegram alerts, deployed on Fly.io (private client work)" src="./assets/project-platform-light.svg" width="49%"></picture>
 </p>
 
-<sub><b>02</b> is public: <a href="https://github.com/tadoumant/elections-dashboard">tadoumant/elections-dashboard</a>. <b>01</b> and <b>03</b> are private; code walkthroughs on request.</sub>
+<sub><b>02</b> · <a href="https://tadoumant.github.io/elections-dashboard/">Live demo</a> · <a href="https://github.com/tadoumant/elections-dashboard">Source code</a> &nbsp;—&nbsp; <b>01</b> and <b>03</b> are private; code walkthroughs on request.</sub>
 
 <br>
 
@@ -55,6 +55,8 @@ Open to **Data Engineer**, **Python Developer** and **Backend Engineer** roles.
 Je travaille à la rencontre de la donnée et du génie logiciel : je conçois des backends Python avec FastAPI et Flask, j'automatise la collecte de données web avec Playwright et Selenium, et je transforme des jeux de données bruts en interfaces réellement utilisables.
 
 Titulaire d'un **Master en Data Science** et d'une **Licence en Ingénierie des Systèmes Informatiques** (SUPMTI). Ouvert aux postes de **Data Engineer**, **Développeur Python** et **Ingénieur Backend**.
+
+Démo en ligne du tableau de bord électoral : [tadoumant.github.io/elections-dashboard](https://tadoumant.github.io/elections-dashboard/).
 
 <!--
 Contact — add verified links only:
